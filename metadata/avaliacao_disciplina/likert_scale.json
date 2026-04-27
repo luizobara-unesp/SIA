@@ -1,0 +1,22 @@
+{
+    "A1": {
+        "label": "Discordo totalmente",
+        "value": 1
+    },
+    "A2": {
+        "label": "Discordo",
+        "value": 2
+    },
+    "A3": {
+        "label": "Indiferente (neutro)",
+        "value": 3
+    },
+    "A4": {
+        "label": "Concordo",
+        "value": 4
+    },
+    "A5": {
+        "label": "Concordo totalmente",
+        "value": 5
+    }
+}

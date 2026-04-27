@@ -13,11 +13,25 @@ dist/
 .env
 .env.*
 
-data/raw/*
-data/processed/*
+data/raw/avaliacao_disciplina_docente/*
+data/raw/avaliacao_disciplina/*
+data/raw/avaliacao_docente/*
+data/raw/avaliacao_bem_estar/*
 
-!data/raw/.gitkeep
-!data/processed/.gitkeep
+data/processed/avaliacao_bem_estar/*
+data/processed/avaliacao_disciplina_docente/*
+data/processed/avaliacao_disciplina/*
+data/processed/avaliacao_docente/*
+
+!data/raw/avaliacao_disciplina_docente/.gitkeep
+!data/raw/avaliacao_disciplina/.gitkeep
+!data/raw/avaliacao_docente/.gitkeep
+!data/raw/avaliacao_bem_estar/.gitkeep
+
+!data/processed/avaliacao_bem_estar/.gitkeep
+!data/processed/avaliacao_disciplina_docente/.gitkeep
+!data/processed/avaliacao_disciplina/.gitkeep
+!data/processed/avaliacao_docente/.gitkeep
 
 *.pbix.autosave
 *.tmp
